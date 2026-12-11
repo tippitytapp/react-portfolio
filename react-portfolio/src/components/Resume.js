@@ -1,5 +1,5 @@
 import React from "react";
-import * as resume from "../downloads/Marc Tapp Resume.pdf"
+import resume from "../downloads/Marc Tapp Resume.pdf"
 
 function Resume() { 
     return (

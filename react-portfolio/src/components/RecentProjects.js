@@ -1,9 +1,9 @@
 import React, {useState} from "react";
 import { Button, Modal, ModalHeader, ModalBody, ModalFooter } from 'reactstrap';
-import * as essent from "../assets/essent.JPG";
-import * as nasaAPOD from "../assets/nasaAPOD.PNG";
-import * as ricknmorty from "../assets/ricknmorty.PNG";
-import * as expatjournal from "../assets/expatjournal2.PNG";
+import essent from "../assets/essent.JPG";
+import nasaAPOD from "../assets/nasaAPOD.PNG";
+import ricknmorty from "../assets/ricknmorty.PNG";
+import expatjournal from "../assets/expatjournal2.PNG";
 
 function RecentProjects(props){
     const {className} = props;
