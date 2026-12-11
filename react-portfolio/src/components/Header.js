@@ -1,79 +1,77 @@
 import React from 'react';
 import { Link } from "react-router-dom";
-import * as logo from "../assets/newlogo.png"
-import * as resume from "../downloads/Marc Tapp Resume.pdf"
 
 function Header(){
     return (
       <div className="header">
-        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-          <Link class="navbar-brand">Marc Tapp</Link>
+        <nav className="navbar navbar-expand-lg navbar-dark bg-dark">
+          <Link to="/" className="navbar-brand">Marc Tapp</Link>
           <button
-            class="navbar-toggler"
+            className="navbar-toggler"
             type="button"
-            data-toggle="collapse"
-            data-target="#navbarText"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarText"
             aria-controls="navbarText"
             aria-expanded="false"
             aria-label="Toggle navigation"
           >
-            <span class="navbar-toggler-icon"></span>
+            <span className="navbar-toggler-icon"></span>
           </button>
-          <div class="collapse navbar-collapse" id="navbarText">
-            <ul class="navbar-nav mr-auto">
-              <li class="nav-item active">
-                <Link to="/" class="nav-link">
-                  Home <span class="sr-only">(current)</span>
+          <div className="collapse navbar-collapse" id="navbarText">
+            <ul className="navbar-nav me-auto">
+              <li className="nav-item active">
+                <Link to="/" className="nav-link">
+                  Home <span className="visually-hidden">(current)</span>
                 </Link>
               </li>
-              <li class="nav-item">
-                <Link to="/about" class="nav-link">
+              <li className="nav-item">
+                <Link to="/about" className="nav-link">
                   About
                 </Link>
               </li>
-              <li class="nav-item dropdown">
-                {/* <a class="nav-link" download href={resume}>
+              <li className="nav-item dropdown">
+                {/* <a className="nav-link" download href={resume}>
                   Download Resume
                 </a> */}
                 <Link
                   to="/resume"
-                  class="nav-link dropdown-toggle"
-                  data-toggle="dropdown"
+                  className="nav-link dropdown-toggle"
+                  data-bs-toggle="dropdown"
                   aria-haspopup="true"
                   aria-expanded="false"
                 >
                   Resume
                 </Link>
               </li>
-              <li class="nav-item">
+              <li className="nav-item">
                 <a
-                  class="nav-link"
+                  className="nav-link"
                   href="https://www.github.com/tippitytapp"
                   target="_blank"
                 >
-                  <i class="fab fa-github"></i>&nbsp;Github
+                  <i className="fab fa-github"></i>&nbsp;Github
                 </a>
               </li>
-              <li class="nav-item">
+              <li className="nav-item">
                 <a
-                  class="nav-link"
+                  className="nav-link"
                   href="https://www.linkedin.com/in/marctapp"
                   target="_blank"
                 >
-                  <i class="fab fa-linkedin"></i>&nbsp;LinkedIn
+                  <i className="fab fa-linkedin"></i>&nbsp;LinkedIn
                 </a>
               </li>
-              <li class="nav-item">
+              <li className="nav-item">
                 <a
-                  class="nav-link"
+                  className="nav-link"
                   href="https://www.twitter.com/tappmarcalan"
                   target="_blank"
                 >
-                  <i class="fab fa-twitter"></i>&nbsp;Twitter
+                  <i className="fab fa-twitter"></i>&nbsp;Twitter
                 </a>
               </li>
             </ul>
-            <span class="navbar-text">Full Stack Development</span>
+            <span className="navbar-text">Full Stack Development</span>
           </div>
         </nav>
       </div>

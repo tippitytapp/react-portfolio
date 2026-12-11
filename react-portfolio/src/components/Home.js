@@ -1,6 +1,4 @@
-import React, { useEffect } from "react";
-import * as facepic from "../assets/facePicture.jpg";
-import axios from "axios";
+import React from "react";
 
 
 
